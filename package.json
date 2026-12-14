@@ -1,0 +1,5 @@
+{
+  "name": "cojun",
+  "version": "0.1.0",
+  "description": "Cdata flat checks for XML documents (typescript, single file, no dependencies)"
+}
